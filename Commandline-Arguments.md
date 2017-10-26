@@ -4,8 +4,8 @@
 ## operates
 name|operate
 :--|:--
-(none)|default is build
-build|do build
+(none)|default operate is build
+build|build your project
 check|check build artifacts
 clean|delete build artifacts
 help|print help
@@ -16,7 +16,7 @@ version|print version
 ## args
 ident|means/usage
 :--|:--
--q|quiet
--o|output to file, -o [filename]
--t|no comments
--b|block module(no compile) -b [modname]
+-q|be quiet
+-o|output to file `-o [filename]`
+-t|do not add comments in build artifacts
+-b|do not compile module `-b [modname]`
